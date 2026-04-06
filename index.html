@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pottweb – Webdesign Ruhrgebiet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet" />
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    html, body { margin: 0; background: #0A1018; font-family: 'Inter', system-ui, sans-serif; font-optical-sizing: none; }
+    * { font-synthesis: none; box-sizing: border-box; }
+    #root > div, #root > div > div { width: 100% !important; min-width: 0; }
+    #root > div > div { padding-left: max(96px, calc((100vw - 1248px) / 2)) !important; padding-right: max(96px, calc((100vw - 1248px) / 2)) !important; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    function App() {
+      return (
+        <div style={{ backgroundColor: '#0A1018', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', fontSynthesis: 'none', height: '6200px', MozOsxFontSmoothing: 'grayscale', overflow: 'clip', WebkitFontSmoothing: 'antialiased', width: '1440px' }}>
+      <div style={{ backgroundColor: '#0A0E14', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(16.2% -0.003 -0.014) 0%, oklab(17.6% -0.005 -0.019) 100%)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', height: '1040px', paddingBottom: '120px', paddingLeft: '96px', paddingRight: '96px', paddingTop: '50px', position: 'relative', width: '1440px' }}>
+        <div style={{ backgroundImage: 'radial-gradient(circle farthest-corner at 42% 38% in oklab, oklab(91.8% -0.129 0.105 / 18%) 0%, oklab(79.6% 0.087 0.092 / 14%) 28%, oklab(68.5% 0.057 -0.168 / 10%) 50%, oklab(68.5% 0.057 -0.168 / 0%) 80%)', borderRadius: '999px', boxSizing: 'border-box', height: '620px', opacity: '0.92', position: 'absolute', right: '-260px', top: '-210px', width: '620px' }} />
+        <div style={{ backgroundImage: 'radial-gradient(circle farthest-corner at 50% 50% in oklab, oklab(75.9% -0.134 0.007 / 14%) 0%, oklab(75.9% -0.134 0.007 / 0%) 76%)', borderRadius: '999px', bottom: '-300px', boxSizing: 'border-box', height: '560px', left: '-240px', minHeight: 1, opacity: '0.8', position: 'absolute', top: '280px', width: '560px' }} />
+        <div style={{ alignItems: 'center', borderBottomColor: '#2C3A4B', borderBottomStyle: 'solid', borderBottomWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '62px', justifyContent: 'space-between', position: 'relative' }}>
+          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
+            <div style={{ alignItems: 'center', backgroundColor: '#13241F', borderRadius: '17px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', width: '34px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                PW
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '18px', lineHeight: '20px', whiteSpaceCollapse: 'preserve' }}>
+                pottweb
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '11px', letterSpacing: '0.08em', lineHeight: '14px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve' }}>
+                Webdesign Ruhrgebiet
+              </div>
+            </div>
+          </div>
+          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '28px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Leistungen
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Ablauf
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Referenzen
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Kontakt
+            </div>
+          </div>
+          <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(87.7% -0.104 -0.056) 0%, oklab(67.7% 0.040 -0.172) 47%, oklab(74.1% 0.182 -0.022) 100%)', borderRadius: '999px', boxShadow: '#8B84FF33 0px 6px 14px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '40px', justifyContent: 'center', paddingBlock: '1px', paddingInline: '1px', width: '144px' }}>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(22.2% -0.004 -0.032) 0%, oklab(22.1% -0.003 -0.023) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '38px', justifyContent: 'center', whiteSpaceCollapse: 'collapse', width: '142px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', fontWeight: 700, lineHeight: '16px', width: 'max-content' }}>
+                Erstgespräch
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', flexShrink: '1', gap: '72px', position: 'relative' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '28px', width: '690px' }}>
+            <div style={{ alignItems: 'center', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', width: 'fit-content' }}>
+              <div style={{ boxSizing: 'border-box', color: '#A5E35E', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Dein Webdesigner aus dem Pott
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '84px', letterSpacing: '-0.045em', lineHeight: '80px', whiteSpaceCollapse: 'preserve' }}>
+              Für KMU, die online was hermachen wollen.
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '22px', lineHeight: '34px', maxWidth: '640px', whiteSpaceCollapse: 'preserve' }}>
+              Wir sind kein Berliner Startup und keine Düsseldorfer Agentur. Wir bauen professionelle Websites für lokale Betriebe hier in NRW. Schnell, zum Festpreis, persönlich.
+            </div>
+            <div style={{ boxSizing: 'border-box', display: 'flex', gap: '12px' }}>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(87.7% -0.104 -0.056) 0%, oklab(67.7% 0.040 -0.172) 47%, oklab(74.1% 0.182 -0.022) 100%)', borderRadius: '999px', boxShadow: '#8B84FF2E 0px 8px 20px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '56px', justifyContent: 'center', paddingBlock: '1px', paddingInline: '1px', width: '151px' }}>
+                <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(22.2% -0.004 -0.032) 0%, oklab(22.1% -0.003 -0.023) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '54px', justifyContent: 'center', whiteSpaceCollapse: 'collapse', width: '149px' }}>
+                  <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', fontWeight: 700, lineHeight: '18px', width: 'max-content' }}>
+                    zum Erstgespräch
+                  </div>
+                </div>
+              </div>
+              <div style={{ alignItems: 'center', backgroundColor: '#10181FCC', borderColor: '#3A4E63', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '56px', justifyContent: 'center', paddingInline: '24px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#A9B8C8', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                  So funktioniert's
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '18px', height: '590px' }}>
+            <div style={{ backgroundImage: 'linear-gradient(in oklab 150deg, oklab(27.6% 0.018 -0.029) 0%, oklab(27.8% -0.006 -0.027) 45%, oklab(31.3% -0.023 0.018) 100%)', backgroundOrigin: 'border-box', borderColor: '#47596C', borderRadius: '22px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', height: '364px', paddingBlock: '16px', paddingInline: '16px' }}>
+              <div style={{ borderRadius: '10px', boxSizing: 'border-box', display: 'flex', gap: '6px' }}>
+                <div style={{ backgroundColor: '#FF7F52', borderRadius: '4px', boxSizing: 'border-box', flexShrink: '0', height: '8px', width: '8px' }} />
+                <div style={{ backgroundColor: '#84DC3B', borderRadius: '4px', boxSizing: 'border-box', flexShrink: '0', height: '8px', width: '8px' }} />
+                <div style={{ backgroundColor: '#6E80FF', borderRadius: '4px', boxSizing: 'border-box', flexShrink: '0', height: '8px', width: '8px' }} />
+              </div>
+              <div style={{ backgroundColor: '#D4D9E0', borderRadius: '10px', boxSizing: 'border-box', flexShrink: '0', height: '40px' }} />
+              <div style={{ backgroundColor: '#1F2833', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', flexShrink: '1', gap: '10px' }}>
+                <div style={{ backgroundColor: '#D0C7B5', backgroundImage: 'linear-gradient(in oklab 135deg, oklab(33.9% -0.037 0.002) 0%, oklab(30.4% -0.010 -0.025) 60%, oklab(31.5% -0.014 0.022) 100%)', backgroundOrigin: 'border-box', borderColor: '#4F6E67', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', flexBasis: '0%', flexGrow: '1', flexShrink: '1' }} />
+                <div style={{ backgroundColor: '#BFB39D', backgroundImage: 'linear-gradient(in oklab 135deg, oklab(30.2% 0.020 0.017) 0%, oklab(28.2% 0.020 -0.024) 62%, oklab(35% -0.036 0.006) 100%)', backgroundOrigin: 'border-box', borderColor: '#6F627A', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', flexShrink: '0', width: '120px' }} />
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '16px', height: '166px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: '#13241F', backgroundImage: 'linear-gradient(in oklab 135deg, oklab(28.6% -0.035 -.0001) 0%, oklab(27% -0.006 -0.023) 52%, oklab(29.3% -0.012 0.018) 100%)', backgroundOrigin: 'border-box', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '10px', justifyContent: 'space-between', paddingBlock: '16px', paddingInline: '14px' }}>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#B8CDC4', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '11px', letterSpacing: '0.08em', lineHeight: '14px', textTransform: 'uppercase' }}>
+                  Launch
+                </div>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#F2FAF7', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '52px', lineHeight: '44px', whiteSpaceCollapse: 'preserve' }}>
+                  7-14
+                </div>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve' }}>
+                  Tage bis zur ersten live-fähigen Version.
+                </div>
+              </div>
+              <div style={{ alignItems: 'start', backgroundColor: '#9ECF5B', backgroundImage: 'linear-gradient(in oklab 135deg, oklab(28% 0.013 0.021) 0%, oklab(27.1% 0.021 -0.034) 52%, oklab(32.4% -0.029 0.008) 100%)', backgroundOrigin: 'border-box', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '10px', justifyContent: 'space-between', paddingBlock: '16px', paddingInline: '14px', width: '180px' }}>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '11px', letterSpacing: '0.08em', lineHeight: '14px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve' }}>
+                  Leads
+                </div>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#F2FAF7', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '46px', lineHeight: '40px', whiteSpaceCollapse: 'preserve' }}>
+                  2.4x
+                </div>
+                <div style={{ alignSelf: 'stretch', boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve' }}>
+                  Mehr qualifizierte Anfragen im Schnitt.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundColor: '#0B1119', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(17.6% -0.005 -0.019) 0%, oklab(18.1% -0.004 -0.020) 100%)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '24px', height: '220px', paddingBlock: '20px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ backgroundColor: '#2A394A', boxSizing: 'border-box', flexShrink: '0', height: '1px' }} />
+        <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+          <div style={{ boxSizing: 'border-box', color: '#A9B8C8', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', letterSpacing: '0.08em', lineHeight: '18px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            Lokale Betriebe vertrauen auf pottweb
+          </div>
+          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '28px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '22px', lineHeight: '24px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Müller Sanitär
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '22px', lineHeight: '24px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Praxis Seidel
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '22px', lineHeight: '24px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Elektro Nord
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '22px', lineHeight: '24px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Studio West
+            </div>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(87.7% -0.104 -0.056) 0%, oklab(67.7% 0.040 -0.172) 47%, oklab(74.1% 0.182 -0.022) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', paddingBlock: '1px', paddingInline: '1px', width: '110px' }}>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(22.2% -0.004 -0.032) 0%, oklab(22.1% -0.003 -0.023) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', whiteSpaceCollapse: 'collapse', width: '108px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', fontWeight: 700, lineHeight: '16px', width: 'max-content' }}>
+                  +180% Leads
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style={{ backgroundColor: '#2A394A', boxSizing: 'border-box', flexShrink: '0', height: '1px' }} />
+      </div>
+      <div style={{ backgroundColor: '#0C121B', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(18.1% -0.004 -0.020) 0%, oklab(18.8% -0.003 -0.028) 100%)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '78px', height: '860px', paddingBlock: '76px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '28px', width: '500px' }}>
+          <div style={{ alignItems: 'center', backgroundColor: '#1A2B2200', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: 'fit-content' }}>
+            <div style={{ boxSizing: 'border-box', color: '#A5E35E', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Warum pottweb
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '68px', letterSpacing: '-0.035em', lineHeight: '66px', whiteSpaceCollapse: 'preserve' }}>
+            Warum lokale Unternehmen mit pottweb arbeiten
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '20px', lineHeight: '32px', whiteSpaceCollapse: 'preserve' }}>
+            Schnelle Umsetzung, klare Preise und kein Technik-Stress. Du sagst, was Du brauchst - wir liefern die Website, die Kunden gewinnt.
+          </div>
+        </div>
+        <div style={{ borderBottomColor: '#2D4257', borderBottomStyle: 'solid', borderBottomWidth: '1px', borderTopColor: '#2D4257', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '20px', justifyContent: 'space-between', paddingBlock: '27px', width: '670px' }}>
+          <div style={{ alignItems: 'flex-start', backgroundColor: '#111A23AD', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', height: '198px', justifyContent: 'flex-start', paddingBlock: '20px', paddingInline: '20px', width: '670px' }}>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '14px', width: '100%' }}>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '17px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', width: '34px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', fontWeight: 700, lineHeight: '16px' }}>
+                  01
+                </div>
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '38px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Fertig in Tagen, nicht Monaten
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '32px', maxWidth: '620px', whiteSpaceCollapse: 'preserve', width: '100%' }}>
+              Deine Website geht in wenigen Tagen live. Kein wochenlanges Warten, keine endlosen Abstimmungsrunden.
+            </div>
+          </div>
+          <div style={{ alignItems: 'flex-start', backgroundColor: '#111A23AD', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', height: '198px', justifyContent: 'flex-start', paddingBlock: '20px', paddingInline: '20px', width: '670px' }}>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '14px', width: '100%' }}>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '17px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', width: '34px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', fontWeight: 700, lineHeight: '16px' }}>
+                  02
+                </div>
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '38px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Ein Bruchteil der Agenturkosten
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '32px', maxWidth: '620px', whiteSpaceCollapse: 'preserve', width: '100%' }}>
+              Professionelle Qualität ohne das Preisschild einer klassischen Agentur. Feste Preise, keine versteckten Kosten.
+            </div>
+          </div>
+          <div style={{ alignItems: 'flex-start', backgroundColor: '#111A23AD', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', height: '198px', justifyContent: 'flex-start', paddingBlock: '20px', paddingInline: '20px', width: '670px' }}>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '14px', width: '100%' }}>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '17px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '34px', justifyContent: 'center', width: '34px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', fontWeight: 700, lineHeight: '16px' }}>
+                  03
+                </div>
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '38px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Kein Technik-Wissen nötig
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '32px', maxWidth: '620px', whiteSpaceCollapse: 'preserve', width: '100%' }}>
+              Du sagst uns, was Du brauchst. Wir kümmern uns um alles Technische, von der Domain bis zum Hosting.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundColor: '#0D1320', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(18.8% -0.003 -0.028) 0%, oklab(19.2% -0.003 -0.028) 100%)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '32px', height: '700px', paddingBlock: '72px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ alignItems: 'flex-start', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '8px', justifyContent: 'flex-start' }}>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '52px', lineHeight: '52px', maxWidth: '1120px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            So funktioniert's
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A5E35E', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '18px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            In 3 Schritten
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '18px', lineHeight: '30px', maxWidth: '920px', whiteSpaceCollapse: 'preserve' }}>
+          Wir starten mit einem kurzen Gespräch, bauen Deine Website und schalten sie live - ohne komplizierte Prozesse.
+        </div>
+        <div style={{ backgroundImage: 'linear-gradient(in oklab 90deg, oklab(54.5% -0.052 0.045) 0%, oklab(42.5% -0.019 -0.049) 55%, oklab(45.2% 0.026 0.043) 100%)', boxSizing: 'border-box', flexShrink: '0', height: '2px' }} />
+        <div style={{ boxSizing: 'border-box', display: 'flex', gap: '34px' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '14px', height: '180px' }}>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '22px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '44px', justifyContent: 'center', width: '44px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', fontWeight: 700, lineHeight: '18px' }}>
+                01
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '36px', whiteSpaceCollapse: 'preserve' }}>
+              Kurzes Gespräch
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '26px', whiteSpaceCollapse: 'preserve' }}>
+              Wir reden 15 Minuten über Dein Unternehmen und Deine Ziele. Kein Fachchinesisch, keine Verpflichtung.
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '14px', height: '180px' }}>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '22px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '44px', justifyContent: 'center', width: '44px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', fontWeight: 700, lineHeight: '18px' }}>
+                02
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '36px', whiteSpaceCollapse: 'preserve' }}>
+              Wir bauen Deine Website
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '26px', whiteSpaceCollapse: 'preserve' }}>
+              Auf Basis des Gesprächs erstellen wir Deine Website. Du bekommst einen Entwurf und gibst Feedback.
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '14px', height: '180px' }}>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(76.6% -0.020 -0.067 / 22%) 0%, oklab(57.1% -0.023 -0.059 / 10%) 100%)', backgroundOrigin: 'border-box', borderColor: '#A8CEF1B8', borderRadius: '22px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#E5F4FF42 0px 1px 0px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '44px', justifyContent: 'center', width: '44px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#DDECF9', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', fontWeight: 700, lineHeight: '18px' }}>
+                03
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '36px', whiteSpaceCollapse: 'preserve' }}>
+              Deine Website geht online
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '16px', lineHeight: '26px', whiteSpaceCollapse: 'preserve' }}>
+              Nach Deiner Freigabe schalten wir alles live. Domain, Hosting, E-Mail - läuft.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundColor: '#0E1421', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(19.2% -0.003 -0.028) 0%, oklab(19.7% -0.002 -0.030) 100%)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '48px', height: '1260px', paddingBlock: '80px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ alignItems: 'flex-start', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '8px', justifyContent: 'flex-start' }}>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '52px', lineHeight: '52px', maxWidth: '1120px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            Was Du bekommst
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A5E35E', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '18px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            Leistungen
+          </div>
+        </div>
+        <div style={{ backgroundColor: '#13241F', borderColor: '#3F596F', borderRadius: '24px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '390px', overflow: 'clip' }}>
+          <div style={{ backgroundImage: 'linear-gradient(in oklab 140deg, oklab(24.9% -0.029 -.0003) 0%, oklab(25.8% -0.007 -0.029) 55%, oklab(29% -0.010 0.017) 100%)', backgroundOrigin: 'border-box', borderBottomColor: '#3F596F', borderBottomStyle: 'solid', borderBottomWidth: '0px', borderLeftColor: '#3F596F', borderLeftStyle: 'solid', borderLeftWidth: '0px', borderRightColor: '#3F596F', borderRightStyle: 'solid', borderRightWidth: '1px', borderTopColor: '#3F596F', borderTopStyle: 'solid', borderTopWidth: '0px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '12px', paddingBlock: '28px', paddingInline: '28px', width: 'round(62%, 1px)' }}>
+            <div style={{ boxSizing: 'border-box', color: '#A5BBB2', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase' }}>
+              Responsive Design
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '52px', lineHeight: '50px', whiteSpaceCollapse: 'preserve' }}>
+              Auf Handy, Tablet und Desktop stark.
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '17px', lineHeight: '28px', maxWidth: '620px', whiteSpaceCollapse: 'preserve' }}>
+              Deine Website bleibt auf jedem Gerät klar, schnell und leicht verständlich.
+            </div>
+            <div style={{ boxSizing: 'border-box', display: 'flex', gap: '10px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: '#1D2D25', borderColor: '#3E5B48', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#B9DDC0', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                  Mobile
+                </div>
+              </div>
+              <div style={{ alignItems: 'center', backgroundColor: '#1D2D25', borderColor: '#3E5B48', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#B9DDC0', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                  Tablet
+                </div>
+              </div>
+              <div style={{ alignItems: 'center', backgroundColor: '#1D2D25', borderColor: '#3E5B48', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#B9DDC0', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                  Desktop
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style={{ backgroundColor: '#1D332D', backgroundImage: 'linear-gradient(in oklab 145deg, oklab(25.7% -0.008 -0.026) 0%, oklab(28.2% -0.007 -0.029) 100%)', backgroundOrigin: 'border-box', borderColor: '#3E526A', borderStyle: 'solid', borderWidth: '0px', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '10px', paddingBlock: '20px', paddingInline: '20px' }}>
+            <div style={{ backgroundColor: '#1B2430', backgroundImage: 'linear-gradient(in oklab 90deg, oklab(33% -0.006 -0.028) 0%, oklab(28.2% -0.006 -0.025) 50%, oklab(32.2% -0.007 -0.028) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '10px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '50px', width: '434px' }} />
+            <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', flexShrink: '1', gap: '10px' }}>
+              <div style={{ backgroundColor: '#1A232E', backgroundImage: 'linear-gradient(in oklab 150deg, oklab(35.2% -0.008 -0.028) 0%, oklab(29.3% -0.007 -0.025) 58%, oklab(23.7% -0.005 -0.021) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '10px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '208px', width: '314px' }} />
+              <div style={{ backgroundColor: '#1A222D', backgroundImage: 'linear-gradient(in oklab 165deg, oklab(32.6% -0.006 -0.028) 0%, oklab(28.5% -0.008 -0.025) 58%, oklab(23.6% -0.006 -0.022) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '10px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '208px', width: '110px' }} />
+            </div>
+            <div style={{ backgroundColor: '#1A232E', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(31.8% -0.007 -0.028) 0%, oklab(27.4% -0.006 -0.025) 55%, oklab(32.2% -0.007 -0.028) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '10px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '70px', width: '434px' }} />
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '44px', height: '484px' }}>
+          <div style={{ backgroundColor: '#0F1721B3', borderColor: '#3F5A72', borderRadius: '20px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', height: '484px', justifyContent: 'space-between', paddingBlock: '24px', paddingInline: '24px', width: 'round(46%, 1px)' }}>
+            <div style={{ boxSizing: 'border-box', color: '#A5E35E', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve' }}>
+              Sichtbar bei Google
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '58px', lineHeight: '56px', whiteSpaceCollapse: 'preserve' }}>
+              SEO-Grundlagen inklusive.
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '18px', lineHeight: '30px', whiteSpaceCollapse: 'preserve' }}>
+              Saubere Struktur, lokale Relevanz und klare Seitenlogik sorgen dafür, dass Du gefunden wirst.
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '20px', height: '484px', justifyContent: 'center' }}>
+            <div style={{ alignItems: 'flex-start', backgroundColor: '#0F161F9E', borderColor: '#3F5A72', borderRadius: '16px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '12px', height: '148px', justifyContent: 'center', paddingBlock: '20px', paddingInline: '20px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Sicher und schnell
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '24px', maxWidth: '520px', whiteSpaceCollapse: 'preserve', width: '100%' }}>
+                SSL, schnelle Ladezeit, Updates.
+              </div>
+            </div>
+            <div style={{ alignItems: 'flex-start', backgroundColor: '#0F161F9E', borderColor: '#3F5A72', borderRadius: '16px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '12px', height: '148px', justifyContent: 'center', paddingBlock: '20px', paddingInline: '20px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Texte, die für Dich arbeiten
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '24px', maxWidth: '520px', whiteSpaceCollapse: 'preserve', width: '100%' }}>
+                Klarer Text, der Kunden gewinnt.
+              </div>
+            </div>
+            <div style={{ alignItems: 'flex-start', backgroundColor: '#0F161F9E', borderColor: '#3F5A72', borderRadius: '16px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '12px', height: '148px', justifyContent: 'center', paddingBlock: '20px', paddingInline: '20px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '34px', lineHeight: '40px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Kein Technik-Wissen nötig
+              </div>
+              <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(87.7% -0.104 -0.056) 0%, oklab(67.7% 0.040 -0.172) 47%, oklab(74.1% 0.182 -0.022) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '42px', justifyContent: 'center', paddingBlock: '1px', paddingInline: '1px', width: '194px' }}>
+                <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(22.2% -0.004 -0.032) 0%, oklab(22.1% -0.003 -0.023) 100%)', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '40px', justifyContent: 'center', whiteSpaceCollapse: 'collapse', width: '192px' }}>
+                  <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', fontWeight: 700, lineHeight: '16px', width: 'max-content' }}>
+                    Domain + Hosting inklusive
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundColor: '#0F1523', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(19.7% -0.002 -0.030) 0%, oklab(20.7% -0.005 -0.026) 68%, oklab(20.7% -0.006 -0.024) 100%)', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '46px', height: '700px', paddingBlock: '78px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ alignItems: 'flex-start', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '8px', justifyContent: 'flex-start' }}>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '50px', lineHeight: '50px', maxWidth: '1120px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            Das sagen unsere Kunden
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A5E35E', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '18px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+            Testimonials
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', flexShrink: '1', gap: '34px', height: '410px' }}>
+          <div style={{ backgroundColor: '#0C181F8C', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', height: '410px', justifyContent: 'space-between', paddingBlock: '26px', paddingInline: '26px', width: 'round(62%, 1px)' }}>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '58px', lineHeight: '56px', whiteSpaceCollapse: 'preserve' }}>
+              "Ich hatte seit Jahren keine Website. pottweb hat das in einer Woche erledigt."
+            </div>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', justifyContent: 'space-between' }}>
+              <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '20px', whiteSpaceCollapse: 'preserve' }}>
+                  Müller Sanitär
+                </div>
+                <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '18px', whiteSpaceCollapse: 'preserve' }}>
+                  Bochum
+                </div>
+              </div>
+              <div style={{ alignItems: 'center', backgroundColor: '#1F3A33', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', height: '34px', paddingInline: '12px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#B9DDC0', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                  Handwerk
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style={{ backgroundColor: '#0C181F8C', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', height: '410px', justifyContent: 'space-between', paddingBlock: '26px', paddingInline: '26px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '21px', lineHeight: '34px', whiteSpaceCollapse: 'preserve' }}>
+              "Endlich eine Website, für die ich mich nicht schämen muss. Und das zu einem Preis, den ich mir leisten kann."
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '22px', whiteSpaceCollapse: 'preserve' }}>
+              Inhaberin, Muster Kosmetikstudio
+            </div>
+            <div style={{ backgroundColor: '#35515F', boxSizing: 'border-box', flexShrink: '0', height: '1px' }} />
+            <div style={{ alignItems: 'flex-end', backgroundColor: '#0E1A229E', borderColor: '#3F5A72', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '12px', height: '96px', justifyContent: 'space-between', paddingBlock: '20px', paddingInline: '20px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '20px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Mehr Website-Anfragen im ersten Quartal
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#9DE75A', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '62px', lineHeight: '58px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                +180%
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundColor: '#101824', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(20.7% -0.005 -0.026) 0%, oklab(21.5% -0.007 -0.026) 100%)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '32px', height: '620px', paddingBlock: '78px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '20px', justifyContent: 'center', width: '560px' }}>
+          <div style={{ alignItems: 'center', backgroundColor: '#E8E2D400', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '32px', justifyContent: 'center', width: 'fit-content' }}>
+            <div style={{ boxSizing: 'border-box', color: '#A5E35E', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Unser Team
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '56px', lineHeight: '54px', whiteSpaceCollapse: 'preserve', width: '560px' }}>
+            Wer hinter pottweb steht
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '19px', lineHeight: '31px', whiteSpaceCollapse: 'preserve', width: '560px' }}>
+            Wir sind zwei Gründer aus dem Ruhrgebiet mit klarem Fokus: starke Websites für lokale Unternehmen. Du arbeitest direkt mit uns, nicht mit wechselnden Ansprechpartnern.
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', gap: '10px', width: '560px' }}>
+            <div style={{ alignItems: 'center', backgroundColor: '#1A2A22', borderColor: '#35563F', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Direkter Kontakt
+              </div>
+            </div>
+            <div style={{ alignItems: 'center', backgroundColor: '#1A2A22', borderColor: '#35563F', borderRadius: '999px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', height: '32px', paddingInline: '12px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#A9B8C8', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', lineHeight: '16px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+                Antwort in 24h
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexGrow: '1', flexShrink: '1', gap: '24px' }}>
+          <div style={{ backgroundColor: '#0E1821B3', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '14px', paddingBlock: '14px', paddingInline: '14px' }}>
+            <div style={{ backgroundColor: '#1A222D', backgroundImage: 'linear-gradient(in oklab 145deg, oklab(31.8% -0.006 -0.026) 0%, oklab(28.1% -0.008 -0.025) 52%, oklab(23.2% -0.006 -0.022) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '278px', width: '286px' }} />
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '24px', lineHeight: '26px', whiteSpaceCollapse: 'preserve' }}>
+              Marvin
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '20px', whiteSpaceCollapse: 'preserve' }}>
+              Marvin - Strategie & Copy
+            </div>
+          </div>
+          <div style={{ alignSelf: 'stretch', backgroundColor: '#0E1821B3', borderColor: '#3F5A72', borderRadius: '18px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#4E728E47 0px 0px 0px 1px inset', boxSizing: 'border-box', display: 'flex', flexBasis: '0%', flexDirection: 'column', flexGrow: '1', flexShrink: '1', gap: '14px', paddingBlock: '14px', paddingInline: '14px' }}>
+            <div style={{ backgroundColor: '#1A222D', backgroundImage: 'linear-gradient(in oklab 145deg, oklab(31.8% -0.006 -0.026) 0%, oklab(28.1% -0.008 -0.025) 52%, oklab(23.2% -0.006 -0.022) 100%)', backgroundOrigin: 'border-box', backgroundPositionX: 'center', backgroundPositionY: 'center', borderColor: '#4C596B', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxShadow: '#8491A324 0px 0px 0px 1px inset', boxSizing: 'border-box', flexShrink: '0', height: '278px', width: '286px' }} />
+            <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '24px', lineHeight: '26px', whiteSpaceCollapse: 'preserve' }}>
+              Co-Founder
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '20px', whiteSpaceCollapse: 'preserve' }}>
+              Design & Technik
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ alignItems: 'center', backgroundColor: '#111A26', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(21.5% -0.007 -0.026) 0%, oklab(20.3% -0.005 -0.024) 100%)', boxSizing: 'border-box', display: 'flex', flexShrink: '0', gap: '30px', height: '430px', justifyContent: 'space-between', paddingBlock: '64px', paddingInline: '96px', width: '1440px' }}>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '16px', maxWidth: '860px' }}>
+          <div style={{ boxSizing: 'border-box', color: '#EAF2F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '70px', letterSpacing: '-0.03em', lineHeight: '66px', whiteSpaceCollapse: 'preserve' }}>
+            Lass uns über Deine Website reden
+          </div>
+          <div style={{ boxSizing: 'border-box', color: '#A9B8C8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '18px', lineHeight: '30px', whiteSpaceCollapse: 'preserve' }}>
+            15 Minuten, kein Verkaufsdruck, keine Verpflichtung. Wir schauen uns an, was Du brauchst, und sagen Dir ehrlich, ob wir helfen können.
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '14px', width: '320px' }}>
+          <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 95deg, oklab(87.7% -0.104 -0.056) 0%, oklab(67.7% 0.040 -0.172) 47%, oklab(74.1% 0.182 -0.022) 100%)', borderRadius: '12px', boxShadow: '#8B84FF33 0px 10px 22px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '56px', justifyContent: 'center', paddingBlock: '1px', paddingInline: '1px', width: '320px' }}>
+            <div style={{ alignItems: 'center', backgroundImage: 'linear-gradient(in oklab 180deg, oklab(22.2% -0.004 -0.032) 0%, oklab(22.1% -0.003 -0.023) 100%)', borderRadius: '11px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '54px', justifyContent: 'center', whiteSpaceCollapse: 'collapse', width: '318px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#EAF2F6', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', fontWeight: 700, lineHeight: '18px', width: 'max-content' }}>
+                Jetzt Gespräch buchen
+              </div>
+            </div>
+          </div>
+          <div style={{ alignItems: 'center', backgroundColor: '#0B141CD1', borderColor: '#3A5064', borderRadius: '12px', borderStyle: 'solid', borderWidth: '1px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '56px', justifyContent: 'center', paddingInline: '16px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#A9B8C8', display: 'flex', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '18px', whiteSpaceCollapse: 'preserve', width: 'max-content' }}>
+              Oder schreib uns eine Nachricht
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style={{ backgroundImage: 'linear-gradient(in oklab 180deg, oklab(20.3% -0.005 -0.024) 0%, oklab(17.5% -0.005 -0.017) 100%)', backgroundOrigin: 'border-box', borderTopColor: '#233548', borderTopStyle: 'solid', borderTopWidth: '1px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', flexShrink: '0', gap: '28px', height: '370px', paddingBottom: '38px', paddingLeft: '112px', paddingRight: '112px', paddingTop: '56px', width: '100%' }}>
+        <div style={{ boxSizing: 'border-box', display: 'flex', gap: '44px', justifyContent: 'space-between', width: '100%' }}>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '12px', width: 'round(36%, 1px)' }}>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '10px' }}>
+              <div style={{ alignItems: 'center', backgroundColor: '#123228', borderRadius: '999px', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '28px', justifyContent: 'center', width: '28px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#D9F2EA', display: 'flex', flexShrink: '0', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '12px', lineHeight: '14px' }}>
+                  PW
+                </div>
+              </div>
+              <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Space Grotesk", system-ui, sans-serif', fontSize: '20px', lineHeight: '22px' }}>
+                  pottweb
+                </div>
+                <div style={{ boxSizing: 'border-box', color: '#96A8B8', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.08em', lineHeight: '16px', textTransform: 'uppercase' }}>
+                  Webdesign Ruhrgebiet
+                </div>
+              </div>
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#9BAFBF', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '24px' }}>
+              Websites für lokale Unternehmen aus NRW. Persönlich, schnell und zum Festpreis.
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', minWidth: '170px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#C4D1DC', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.1em', lineHeight: '16px', textTransform: 'uppercase' }}>
+              Navigation
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Leistungen
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Ablauf
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Referenzen
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Kontakt
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', minWidth: '200px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#C4D1DC', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.1em', lineHeight: '16px', textTransform: 'uppercase' }}>
+              Leistungen
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Responsive Design
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Sichtbarkeit bei Google
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              Texte, die verkaufen
+            </div>
+          </div>
+          <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '10px', minWidth: '220px' }}>
+            <div style={{ boxSizing: 'border-box', color: '#C4D1DC', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '12px', letterSpacing: '0.1em', lineHeight: '16px', textTransform: 'uppercase' }}>
+              Kontakt
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              hello@pottweb.de
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#E8F0F6', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '15px', lineHeight: '22px' }}>
+              +49 000 000000
+            </div>
+            <div style={{ boxSizing: 'border-box', color: '#9BAFBF', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '14px', lineHeight: '22px' }}>
+              Bochum, Deutschland
+            </div>
+          </div>
+        </div>
+        <div style={{ boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: '16px', width: '100%' }}>
+          <div style={{ backgroundColor: '#2A3B4C', boxSizing: 'border-box', display: 'flex', flexShrink: '0', height: '1px', width: '100%' }} />
+          <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '20px', justifyContent: 'space-between' }}>
+            <div style={{ boxSizing: 'border-box', color: '#8EA2B4', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '18px' }}>
+              © 2026 pottweb. Alle Rechte vorbehalten.
+            </div>
+            <div style={{ alignItems: 'center', boxSizing: 'border-box', display: 'flex', gap: '20px' }}>
+              <div style={{ boxSizing: 'border-box', color: '#B6C5D2', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '18px' }}>
+                Impressum
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#B6C5D2', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '18px' }}>
+                Datenschutz
+              </div>
+              <div style={{ boxSizing: 'border-box', color: '#B6C5D2', flexShrink: '0', fontFamily: '"Inter", system-ui, sans-serif', fontSize: '13px', lineHeight: '18px' }}>
+                LinkedIn
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+  </script>
+<script>
+  // Add click navigation to CTA buttons
+  setTimeout(() => {
+    const ctaTexts = ['Erstgespräch', 'zum Erstgespräch', 'Erstgespräch buchen', 'Jetzt Gespräch buchen', 'Jetzt Erstgespräch buchen'];
+    document.querySelectorAll('div').forEach(el => {
+      const text = el.textContent.trim();
+      if (ctaTexts.some(t => text === t) && el.children.length === 0) {
+        let target = el;
+        // Walk up to find the button-like container (has border-radius)
+        for (let i = 0; i < 4; i++) {
+          if (target.parentElement) target = target.parentElement;
+        }
+        target.style.cursor = 'pointer';
+        target.onclick = () => window.location.href = '/contact.html';
+      }
+    });
+    // Also add Kontakt link in footer
+    document.querySelectorAll('div').forEach(el => {
+      if (el.textContent.trim() === 'Kontakt' && el.children.length === 0 && el.closest('[style*="border-top"]')) {
+        el.style.cursor = 'pointer';
+        el.onclick = () => window.location.href = '/contact.html';
+      }
+    });
+  }, 2000);
+</script>
+</body>
+</html>
